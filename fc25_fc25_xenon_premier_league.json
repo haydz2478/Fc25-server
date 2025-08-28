@@ -1,0 +1,452 @@
+{
+  "name": "FC25 ⚽ Competitive League (Xenon Template)",
+  "description": "FC25 Pro Clubs Competitive League — Xenon-ready JSON template with 20 Premier League teams.",
+  "version": 1,
+  "roles": [
+    {
+      "name": "👑 League Admin",
+      "color": "#FFD700",
+      "hoist": true,
+      "permissions": "ADMINISTRATOR"
+    },
+    {
+      "name": "🛡️ Moderator",
+      "color": "#1F8B4C",
+      "hoist": true,
+      "permissions": "KICK_MEMBERS, BAN_MEMBERS, MANAGE_MESSAGES, MUTE_MEMBERS"
+    },
+    {
+      "name": "📣 Manager",
+      "color": "#FF4500",
+      "hoist": false,
+      "permissions": "MANAGE_CHANNELS, MANAGE_MESSAGES"
+    },
+    {
+      "name": "⚽ Player",
+      "color": "#2ECC71",
+      "hoist": false,
+      "permissions": "SEND_MESSAGES, CONNECT, SPEAK"
+    },
+    {
+      "name": "🚀 Free Agent",
+      "color": "#3498DB",
+      "hoist": false,
+      "permissions": "SEND_MESSAGES, CONNECT"
+    },
+    {
+      "name": "🎥 Media Team",
+      "color": "#9B59B6",
+      "hoist": false,
+      "permissions": "EMBED_LINKS, ATTACH_FILES"
+    },
+    {
+      "name": "🤖 Bots",
+      "color": "#95A5A6",
+      "hoist": false,
+      "permissions": "MANAGE_MESSAGES"
+    }
+  ],
+  "categories": [
+    {
+      "name": "📜 │ League Info",
+      "channels": [
+        {
+          "type": "text",
+          "name": "📖│RULES",
+          "topic": "League rules & regulations — READ BEFORE PLAYING",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "📢│ANNOUNCEMENTS",
+          "topic": "Official league announcements and news",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "📅│FIXTURES",
+          "topic": "Weekly fixtures schedule. Use pinned messages for current week.",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "🏆│RESULTS",
+          "topic": "Post match results + screenshots (Week - Team A 3:2 Team B)",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "📊│LEADERBOARD",
+          "topic": "Official league table & top scorers",
+          "nsfw": false
+        }
+      ]
+    },
+    {
+      "name": "⚽ │ Teams",
+      "channels": [
+        {
+          "type": "text",
+          "name": "📝│TEAM-REGISTRATION",
+          "topic": "Managers register their club here",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "🧑‍💻│FREE-AGENTS",
+          "topic": "Players looking for teams — include platform, position, availability",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "🔄│TRANSFER-MARKET",
+          "topic": "Transfers, signings and trial requests",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "📛│TEAM-NAMING-GUIDES",
+          "topic": "Guidelines for club names, tags, and badges",
+          "nsfw": false
+        }
+      ]
+    },
+    {
+      "name": "💬 │ Community",
+      "channels": [
+        {
+          "type": "text",
+          "name": "💭│GENERAL-CHAT",
+          "topic": "General chat for club members",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "😂│BANTER",
+          "topic": "Football banter & memes",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "🎥│CLIPS-HIGHLIGHTS",
+          "topic": "Share goals, clips and highlights",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "🎯│TACTICS",
+          "topic": "Discuss formations, roles and strategies",
+          "nsfw": false
+        }
+      ]
+    },
+    {
+      "name": "🔊 │ Voice Lobby",
+      "channels": [
+        {
+          "type": "voice",
+          "name": "🎤│GENERAL VC",
+          "bitrate": 64000,
+          "user_limit": 0
+        },
+        {
+          "type": "voice",
+          "name": "🏟️│MATCH ROOM 1",
+          "bitrate": 64000,
+          "user_limit": 0
+        },
+        {
+          "type": "voice",
+          "name": "🏟️│MATCH ROOM 2",
+          "bitrate": 64000,
+          "user_limit": 0
+        }
+      ]
+    },
+    {
+      "name": "⚙️ │ Support",
+      "channels": [
+        {
+          "type": "text",
+          "name": "❓│HELP-DESK",
+          "topic": "Ask about rules, scheduling issues, bans & disputes",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "💡│SUGGESTIONS",
+          "topic": "Suggestions to improve the league",
+          "nsfw": false
+        }
+      ]
+    },
+    {
+      "name": "🔐 │ Team Channels (Private)",
+      "channels": [
+        {
+          "type": "text",
+          "name": "🟥│Arsenal-TEXT",
+          "topic": "Private team channel for Arsenal",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Arsenal-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Aston-Villa-TEXT",
+          "topic": "Private team channel for Aston Villa",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Aston-Villa-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Bournemouth-TEXT",
+          "topic": "Private team channel for Bournemouth",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Bournemouth-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Brentford-TEXT",
+          "topic": "Private team channel for Brentford",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Brentford-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Brighton-&-Hove-Albion-TEXT",
+          "topic": "Private team channel for Brighton & Hove Albion",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Brighton-&-Hove-Albion-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Burnley-TEXT",
+          "topic": "Private team channel for Burnley",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Burnley-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Chelsea-TEXT",
+          "topic": "Private team channel for Chelsea",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Chelsea-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Crystal-Palace-TEXT",
+          "topic": "Private team channel for Crystal Palace",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Crystal-Palace-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Everton-TEXT",
+          "topic": "Private team channel for Everton",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Everton-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Fulham-TEXT",
+          "topic": "Private team channel for Fulham",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Fulham-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Leeds-United-TEXT",
+          "topic": "Private team channel for Leeds United",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Leeds-United-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Liverpool-TEXT",
+          "topic": "Private team channel for Liverpool",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Liverpool-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Manchester-City-TEXT",
+          "topic": "Private team channel for Manchester City",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Manchester-City-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Manchester-United-TEXT",
+          "topic": "Private team channel for Manchester United",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Manchester-United-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Newcastle-United-TEXT",
+          "topic": "Private team channel for Newcastle United",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Newcastle-United-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Nottingham-Forest-TEXT",
+          "topic": "Private team channel for Nottingham Forest",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Nottingham-Forest-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Sunderland-TEXT",
+          "topic": "Private team channel for Sunderland",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Sunderland-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Tottenham-Hotspur-TEXT",
+          "topic": "Private team channel for Tottenham Hotspur",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Tottenham-Hotspur-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│West-Ham-United-TEXT",
+          "topic": "Private team channel for West Ham United",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│West-Ham-United-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        },
+        {
+          "type": "text",
+          "name": "🟥│Wolverhampton-Wanderers-TEXT",
+          "topic": "Private team channel for Wolverhampton Wanderers",
+          "nsfw": false
+        },
+        {
+          "type": "voice",
+          "name": "🟥│Wolverhampton-Wanderers-VC",
+          "bitrate": 64000,
+          "user_limit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏆 │ League Hub",
+      "channels": [
+        {
+          "type": "text",
+          "name": "📈│LEAGUE-TABLE",
+          "topic": "Prem-style league table. Pin weekly standings.",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "⚡│TOP-SCORERS",
+          "topic": "Top scorers & assists leaderboard",
+          "nsfw": false
+        },
+        {
+          "type": "text",
+          "name": "📎│RESOURCES",
+          "topic": "Fixture templates, match reports, logos",
+          "nsfw": false
+        }
+      ]
+    }
+  ]
+}
